@@ -1,0 +1,114 @@
+/* Reset default styles */
+* {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0px auto;
+    line-height: 1.8;
+}
+
+body {
+    background: #fff;
+    color: #222;
+}
+
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    font-family: Arial, sans-serif;
+}
+
+/* h1 {
+    margin-bottom: 0.25rem;
+} */
+
+/* .description {
+    margin-top: 0;
+    color: #59677d;
+} */
+
+#vis svg {
+    margin: 2rem 0;
+    background: #fff;
+    border: 1px solid #ccc; /*otherwise you can't see this part*/
+}
+
+.x-axis path,
+.y-axis path,
+.x-axis line,
+.y-axis line {
+    stroke: #333;
+    shape-rendering: crispEdges;
+}
+
+.x-axis text,
+.y-axis text {
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+
+.axis-label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.sleep-line {
+    fill: none;
+    stroke-width: 7px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.sleep-point {
+    stroke: white;
+    stroke-width: 2px;
+    cursor: pointer;
+}
+
+.sleep-point:hover,
+.sleep-point.selected {
+    stroke: #222;
+    stroke-width: 4px;
+}
+
+.legend-label {
+    font-size: 12px;
+}
+
+#tooltip {
+    position: absolute; /* So we can move it with the cursor */
+    max-width: 260px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    pointer-events: none; /* Prevent tooltip from interfering with mouse events */
+    font-size: 12px;
+    line-height: 1.5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+#stageInfo {
+    margin: 0.5rem 0 1rem;
+    padding: 14px 18px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fafbfe;
+}
+
+#stageInfo h2 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+#stageInfo p {
+    margin: 0;
+}
+
+.source {
+    color: #667085;
+    font-size: 12px;
+}
+
+.source a {
+    color: #365f9d;
+}
